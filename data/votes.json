@@ -1,0 +1,11 @@
+{
+  "candidates": [
+    "OptionA",
+    "OptionB"
+  ],
+  "votes": {
+    "OptionA": 0,
+    "OptionB": 0
+  },
+  "voters": {}
+}
